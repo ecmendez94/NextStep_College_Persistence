@@ -1,35 +1,47 @@
-# Publish this repository to GitHub
+# NextStep GitHub Guide
 
-No GitHub account was connected while this package was built. These steps create the real hosted repository using your account.
+## Project repository
+**Repository:** https://github.com/ecmendez94/NextStep_College_Persistence
 
-## Simple browser method
+**Author and sole contributor:** Enrique C. Mendez Jr.
 
-1. Sign in to GitHub and choose **New repository**.
-2. Name it `nextstep-college-persistence`. Choose visibility according to your course's sharing requirements.
-3. Create the empty repository.
-4. Choose **uploading an existing file** or **Add file → Upload files**.
-5. Upload the **contents** of this extracted folder so `README.md` and `app.py` are at the repository root. Do not upload only the ZIP.
-6. Include `.github/workflows/tests.yml` and `.streamlit/config.toml` if your file browser hides dot folders. Git is the more reliable method for those.
-7. Commit the files. Verify that the README renders, the `data/` directory is present, and the Actions tests run.
-8. Copy your actual repository URL into the course submission and `docs/TEAM.md`.
+The repository is published on GitHub and includes the application, README, setup instructions, tests, and project documentation.
 
-## Git command method
+## Work in GitHub Codespaces
+1. Open the repository link above.
+2. Select **Code → Codespaces**.
+3. Open your existing codespace or create a new one.
+4. Follow `SETUP.md` to install dependencies and run the application.
 
-Run inside the extracted folder after creating an empty GitHub repository:
+Changes made in Codespaces must be committed and pushed to appear in the GitHub repository.
+
+## Save and publish updates
+Run these commands from the repository folder:
 
 ```bash
-git init -b main
+git status
 git add .
-git commit -m "Build NextStep college persistence prototype"
-git remote add origin https://github.com/YOUR-USERNAME/nextstep-college-persistence.git
-git push -u origin main
+git commit -m "Update NextStep project"
+git push origin main
 ```
 
-Replace `YOUR-USERNAME` with your real account name. Authenticate through GitHub's supported sign-in flow. Never put an API token or password in the remote URL.
+Review the files listed by `git status` before staging them. Use a commit message that describes your changes.
 
-## Before sharing
+## Download and run on another computer
+```bash
+git clone https://github.com/ecmendez94/NextStep_College_Persistence.git
+cd NextStep_College_Persistence
+```
 
-- Run the tests and inspect the app.
-- Add confirmed teammate names and actual contributions.
-- Keep `.env`, `.venv`, credentials, and real student records out of Git.
-- Use the real repository URL; a local folder or ZIP is not a hosted GitHub repository.
+Then follow `SETUP.md`.
+
+## Check the project
+With the Python environment activated, run:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest tests -q
+python scripts/evaluate.py
+```
+
+The standard evaluation uses Practice mode. Live AI evaluation requires a valid API key and a separate run.
