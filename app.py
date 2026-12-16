@@ -105,8 +105,6 @@ with check_tab:
                     if source["source_url"]:
                         st.markdown(f"[Official source]({source['source_url']})")
             st.download_button("Download my plan (JSON)", public_export(outcome), "nextstep_plan.json", "application/json")
-        with st.expander("Workflow checks"):
-            st.dataframe(outcome.events, hide_index=True, width="stretch")
 
 with library_tab:
     st.subheader("A small directory, not every possible path")
@@ -126,17 +124,33 @@ with library_tab:
     st.info("Competency-based describes how learning is assessed. It can also be online.")
 
 with about_tab:
-    st.subheader("Three techniques, one useful plan")
-    st.write("**RAG:** retrieve relevant passages from the support guide and reviewed program snapshots before writing a plan.")
-    st.write("**Structured output:** the model returns defined fields; the app validates them and checks program and source IDs.")
-    st.write("**Guardrails:** validate input, remove detected identifiers, check for injection markers, and withhold unsafe or invalid output.")
-    st.write("The local matcher narrows choices. In Live AI mode, the model turns your situation and retrieved evidence into a tailored explanation, action, and advisor message.")
-    st.caption("Practice mode is a deterministic preview. It does not demonstrate live model quality. No student records are accessed or changed.")
-    st.subheader("What we can and cannot conclude")
-    report = Path(__file__).parent / "evaluation_results.json"
-    if report.exists():
-        evaluation = json.loads(report.read_text())
-        st.json({k:v for k,v in evaluation.items() if k != "cases"})
-    else:
-        st.write("Run python scripts/evaluate.py to create the evaluation summary.")
-    st.caption("Known limits: three business programs, one campus location, basic pattern-based privacy and injection checks, no cost or credit evaluation, no live outcome study.")
+    st.subheader("One manageable step forward")
+    st.write(
+        "Returning to college can mean balancing school with work, family, "
+        "and other responsibilities. NextStep helps you identify one action "
+        "you can take to keep moving forward."
+    )
+
+    st.subheader("How to use NextStep")
+    st.write("1. Share what is making it hard to stay enrolled.")
+    st.write("2. Tell us about your schedule and learning preferences.")
+    st.write(
+        "3. Get a suggested next step and a message you can adapt "
+        "to contact your advisor."
+    )
+    st.write(
+        "4. If you want alternatives, explore a program example "
+        "that matches your preferences."
+    )
+
+    st.subheader("Before making a change")
+    st.write(
+        "Start by asking about support in your current program. "
+        "If you explore another program, confirm admission requirements, "
+        "accepted credits, total costs, and financial aid with that school."
+    )
+    st.caption(
+        "NextStep includes three business-program examples. "
+        "Suggestions help you start a conversation; they do not "
+        "confirm eligibility or replace academic advising."
+    )
