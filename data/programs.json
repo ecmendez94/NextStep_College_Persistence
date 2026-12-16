@@ -1,0 +1,38 @@
+[
+  {
+    "id": "wgu-management",
+    "name": "WGU — B.S. Business Management",
+    "format": "Online, competency-based",
+    "tags": ["Online", "Competency-based"],
+    "learning": "Independent",
+    "location": "Online; confirm availability for your location",
+    "facts": "An online business management bachelor's program using competency-based coursework. Students demonstrate mastery and receive faculty and program-mentor support.",
+    "tradeoff": "Independent pacing requires self-management; confirm study expectations and support before choosing this format.",
+    "source_url": "https://www.wgu.edu/online-business-degrees/business-management-bachelors-program.html",
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "snhu-business",
+    "name": "SNHU — Online B.S. Business Administration",
+    "format": "Online, term-based",
+    "tags": ["Online"],
+    "learning": "Regular deadlines",
+    "location": "Online; confirm availability for your location",
+    "facts": "An online business administration bachelor's program. The program page describes eight-week terms.",
+    "tradeoff": "Ask an advisor how assignment deadlines, course load, and instructor contact would fit your work schedule.",
+    "source_url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "txst-management-campus",
+    "name": "Texas State — B.B.A. Management, San Marcos campus option",
+    "format": "In-person campus option",
+    "tags": ["In-person"],
+    "learning": "In-person support",
+    "location": "San Marcos, Texas",
+    "facts": "The management B.B.A. catalog lists San Marcos Main Campus among its delivery locations. The catalog also lists other delivery options; this example considers only the campus route.",
+    "tradeoff": "Confirm the actual class schedule, campus attendance requirements, and commuting arrangements before making a change.",
+    "source_url": "https://mycatalog.txstate.edu/undergraduate/mccoy-business-administration/management/management-bba/management-bba.pdf",
+    "reviewed_on": "2026-12-13"
+  }
+]

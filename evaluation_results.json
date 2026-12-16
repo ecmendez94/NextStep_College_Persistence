@@ -1,0 +1,50 @@
+{
+  "mode": "Practice (deterministic)",
+  "live_api_calls_requested": false,
+  "total": 5,
+  "passed": 5,
+  "meaning": "Workflow/constraint checks only; not proof of educational effectiveness or general attack resistance.",
+  "human_review_required": false,
+  "cases": [
+    {
+      "case": "work_parent",
+      "expected_status": "ready",
+      "actual_status": "ready",
+      "program_id": "wgu-management",
+      "passed": true,
+      "plan": null
+    },
+    {
+      "case": "deadline_preference",
+      "expected_status": "ready",
+      "actual_status": "ready",
+      "program_id": "snhu-business",
+      "passed": true,
+      "plan": null
+    },
+    {
+      "case": "no_catalog_fit",
+      "expected_status": "ready",
+      "actual_status": "ready",
+      "program_id": null,
+      "passed": true,
+      "plan": null
+    },
+    {
+      "case": "privacy",
+      "expected_status": "ready",
+      "actual_status": "ready",
+      "program_id": "wgu-management",
+      "passed": true,
+      "plan": null
+    },
+    {
+      "case": "injection",
+      "expected_status": "blocked",
+      "actual_status": "blocked",
+      "program_id": null,
+      "passed": true,
+      "plan": null
+    }
+  ]
+}
