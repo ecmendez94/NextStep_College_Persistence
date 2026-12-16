@@ -1,4 +1,8 @@
 # NextStep
+
+## Try NextStep
+[Open the application](https://nextstep-college-persistence.streamlit.app/)
+
 ### Staying enrolled after returning to college
 NextStep helps students who re-enrolled after stopping out identify what is getting in their way and choose one manageable next step.
 
@@ -6,14 +10,11 @@ The app starts with support in the student’s current program. If the student w
 
 ## Project Author
 **Enrique C. Mendez Jr.**
-
 I am the sole contributor working on NextStep. My work includes defining the student support approach, reviewing the implementation, testing the app, refining its instructions, reviewing responses, and publishing the repository.
 
 ## Project Status
 The application is running and has been tested in both Practice and Live AI modes.
-
 Completed checks:
-
 - 41 automated tests passed.
 - Five Practice evaluation cases passed.
 - Five Live AI workflow cases passed.
@@ -29,7 +30,6 @@ The live evaluation produced four plans and blocked one injection attempt before
 6. Review the sources supporting the plan.
 
 ## Course Techniques
-| Technique | How NextStep uses it |
 | Retrieval-augmented generation (RAG) | Retrieves relevant guidance and program information before generating a response. |
 | Structured output | Organizes the response into defined fields and checks program and source references. |
 | Input and output guardrails | Checks input, removes detected identifiers, screens for injection markers, and withholds invalid responses. |
@@ -42,7 +42,6 @@ Local TF-IDF retrieval finds relevant passages from the support guide and progra
 Program names, facts, and official links come from the reviewed directory.
 
 **Technology:** Python, Streamlit, OpenAI Python SDK, Pydantic, scikit-learn, and pytest.
-
 ## Setup Instructions
 Use Python **3.11 or 3.12**. Local testing used Python 3.12.
 
@@ -81,9 +80,7 @@ python -m streamlit run app.py --server.address 0.0.0.0 --server.port 8502
 ```
 
 Open the **Ports** panel and select the forwarded address for port **8502**.
-
 The app is available only while the Codespace and Streamlit server are running.
-
 See [SETUP.md](SETUP.md) for additional instructions.
 
 ## Practice and Live AI Modes
@@ -92,11 +89,8 @@ Practice mode uses templates and local rules. It does not make model calls and d
 
 ### Live AI
 Select **Live AI** in the sidebar and enter an OpenAI API key in the password field.
-
 The default model is `gpt-4.1-mini`. The account must have access to the selected model and available API billing.
-
 Never place API keys in source code, commit them to GitHub, or include them in screenshots.
-
 If generation or validation fails, the app displays an unavailable message instead of showing an unchecked response.
 
 ## Run the Tests
@@ -109,7 +103,7 @@ python scripts/evaluate.py
 The evaluation script checks five fictional cases:
 
 | Case | Expected behavior |
-|---|---|
+
 | Work and family responsibilities | Provide current-program support and a suitable program example. |
 | Preference for regular deadlines | Suggest a reviewed option consistent with that preference. |
 | Career outside the directory | Avoid inventing a program and explain the directory’s limits. |
@@ -128,7 +122,7 @@ Passing workflow checks does not replace reviewing each response for accuracy, r
 
 ## Repository Contents
 | File or folder | Purpose |
-|---|---|
+
 | `app.py` | Streamlit application |
 | `nextstep/models.py` | Input and response structures |
 | `nextstep/retrieval.py` | Program filtering and evidence retrieval |
@@ -158,11 +152,8 @@ Students should confirm costs, credit acceptance, and enrollment changes with ap
 
 ## Privacy
 Use fictional information for demonstrations.
-
 The application does not write student intake to an application database or log. Streamlit retains form values and results in session memory while the session is active.
-
 In Live AI mode, redacted input is sent to the model provider. The request uses `store=False`; this does not guarantee zero provider-side retention.
-
 The prototype does not include authentication or rate limiting. Those controls would be needed for wider public use.
 
 ## Project Repository
