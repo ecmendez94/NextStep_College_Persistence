@@ -133,7 +133,6 @@ Passing workflow checks does not replace reviewing each response for accuracy, r
 | `data/support_guide.json` | General coaching guidance |
 | `tests/` | Automated tests |
 | `scripts/evaluate.py` | Practice and live evaluation |
-| `docs/` | Report, sources, evaluation notes, and presentation guide |
 | `.github/workflows/tests.yml` | Automated GitHub test configuration |
 
 ## Scope and Limitations
