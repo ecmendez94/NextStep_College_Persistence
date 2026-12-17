@@ -143,14 +143,14 @@ Passing workflow checks does not replace reviewing each response for accuracy, r
 | `nextstep/generation.py` | Live generation and Practice templates |
 | `nextstep/safety.py` | Privacy and injection checks |
 | `nextstep/pipeline.py` | Main processing workflow |
-| `data/programs.json` | Three reviewed program examples |
+| `data/programs.json` | Six reviewed program examples |
 | `data/support_guide.json` | General coaching guidance |
 | `tests/` | Automated tests |
 | `scripts/evaluate.py` | Practice and live evaluation |
 | `.github/workflows/tests.yml` | Automated GitHub test configuration |
 
 ## Scope and Limitations
-This prototype includes one check-in, one support guide, and three business-program examples covering online, in-person, and competency-based study. Competency-based programs may also be online.
+This prototype includes one check-in, a support guide with seven entries, and six business-program examples covering online, in-person, and competency-based study. Competency-based programs may also be online.
 
 Important limitations:
 - The directory is small and does not represent every college, career, or location.

@@ -70,7 +70,7 @@ class PracticeGenerator:
         elif profile.hours < 4:
             question = "What is one study block you could protect before comparing program options?"
         elif profile.wants_alternatives and not chosen:
-            question = "Could a coach help identify options beyond this three-program directory that meet your access and format needs?"
+            question = "Could a coach help identify options beyond this six-program directory that meet your access and format needs?"
         guide_id = {"Work/family":"guide-work", "Finances":"guide-finances", "Academic support":"guide-academic"}[profile.barrier]
         return Plan(
             summary=f"You have returned to college and identified {profile.barrier.lower()} as a barrier. Start with one manageable action in your current program.",
@@ -80,7 +80,7 @@ class PracticeGenerator:
                 f"This is an option to discuss because its {chosen['format'].lower()} format matches your stated preferences. This is a preference match, not an eligibility decision."
                 if chosen else "Start with your current college. No alternative was requested or no reviewed program meets the selected constraints."
             ),
-            tradeoff=chosen["tradeoff"] if chosen else "The directory contains only three business examples; a no-match result is not evidence that no suitable program exists.",
+            tradeoff=chosen["tradeoff"] if chosen else "The directory contains only six business examples; a no-match result is not evidence that no suitable program exists.",
             next_step="Within 48 hours, send the draft below to your current advisor and ask for one concrete appointment or next action.",
             advisor_message=(
                 "Hello, I recently returned to college and want to stay enrolled. "
