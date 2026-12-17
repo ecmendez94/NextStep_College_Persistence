@@ -36,7 +36,7 @@ def match_programs(profile: Profile, programs: list[dict]) -> list[dict]:
         score = 2 if program["learning"] == profile.learning else 0
         score += int(profile.format in program["tags"])
         matches.append({**program, "preference_points": score})
-    return sorted(matches, key=lambda p: (-p["preference_points"], p["id"]))
+    return sorted(matches, key=lambda p: -p["preference_points"])
 
 
 def retrieve(profile: Profile, candidates: list[dict], guides: list[dict]) -> list[dict]:
