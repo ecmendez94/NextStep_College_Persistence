@@ -3,7 +3,10 @@
     "id": "wgu-management",
     "name": "WGU — B.S. Business Management",
     "format": "Online, competency-based",
-    "tags": ["Online", "Competency-based"],
+    "tags": [
+      "Online",
+      "Competency-based"
+    ],
     "learning": "Independent",
     "location": "Online; confirm availability for your location",
     "facts": "An online business management bachelor's program using competency-based coursework. Students demonstrate mastery and receive faculty and program-mentor support.",
@@ -15,7 +18,9 @@
     "id": "snhu-business",
     "name": "SNHU — Online B.S. Business Administration",
     "format": "Online, term-based",
-    "tags": ["Online"],
+    "tags": [
+      "Online"
+    ],
     "learning": "Regular deadlines",
     "location": "Online; confirm availability for your location",
     "facts": "An online business administration bachelor's program. The program page describes eight-week terms.",
@@ -27,12 +32,58 @@
     "id": "txst-management-campus",
     "name": "Texas State — B.B.A. Management, San Marcos campus option",
     "format": "In-person campus option",
-    "tags": ["In-person"],
+    "tags": [
+      "In-person"
+    ],
     "learning": "In-person support",
     "location": "San Marcos, Texas",
     "facts": "The management B.B.A. catalog lists San Marcos Main Campus among its delivery locations. The catalog also lists other delivery options; this example considers only the campus route.",
     "tradeoff": "Confirm the actual class schedule, campus attendance requirements, and commuting arrangements before making a change.",
     "source_url": "https://mycatalog.txstate.edu/undergraduate/mccoy-business-administration/management/management-bba/management-bba.pdf",
     "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "uwp-flex-business",
+    "name": "UW-Parkside — B.S. Business Administration (UW Flexible Option)",
+    "format": "Online, competency-based, self-paced",
+    "tags": [
+      "Online",
+      "Competency-based"
+    ],
+    "learning": "Independent",
+    "location": "Online; confirm availability for your location",
+    "facts": "An online, self-paced business administration bachelor's program in the UW Flexible Option, described as competency-based education for adult learners. Courses run in subscription periods of about 12 weeks that start every month, and a success coach helps students decide how many courses to take each period. The program page lists at least 10 transferable college credits as an admission requirement.",
+    "tradeoff": "Self-pacing requires steady self-management. Ask an enrollment adviser whether you can enroll from your location and how your prior credits would count before deciding.",
+    "source_url": "https://flex.wisconsin.edu/degrees-programs/bachelor-science-business-administration",
+    "reviewed_on": "2026-12-17"
+  },
+  {
+    "id": "etamu-leadership-cbe",
+    "name": "East Texas A&M — BAAS Organizational Leadership (competency-based)",
+    "format": "Online, competency-based, seven-week terms",
+    "tags": [
+      "Online",
+      "Competency-based"
+    ],
+    "learning": "Independent",
+    "location": "Online; confirm availability for your location",
+    "facts": "An online, competency-based organizational leadership bachelor's program at the university formerly called Texas A&M University-Commerce. Students register for up to two courses at the start of each seven-week term and may add more courses when they finish early. The program page says students can transfer previous college credits, workforce courses, and military experience.",
+    "tradeoff": "This is a leadership degree rather than a business administration degree. Ask an advisor how it fits your career goals, and confirm term dates and costs for your state of residence.",
+    "source_url": "https://www.etamu.edu/programs/organizational-leadership-baas-orgl/",
+    "reviewed_on": "2026-12-17"
+  },
+  {
+    "id": "utpb-management-online",
+    "name": "UT Permian Basin — Online B.B.A. Management",
+    "format": "Online, term-based",
+    "tags": [
+      "Online"
+    ],
+    "learning": "Regular deadlines",
+    "location": "Online; confirm availability for your location",
+    "facts": "An online management bachelor's program offered through an AACSB-accredited college of business. The program page describes asynchronous coursework and lists most business courses as eight weeks long.",
+    "tradeoff": "Eight-week courses move quickly. Ask an advisor how many courses fit your work schedule and how your prior credits would transfer.",
+    "source_url": "https://online.utpb.edu/programs/bachelor-of-business-administration/management/",
+    "reviewed_on": "2026-12-17"
   }
 ]
