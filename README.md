@@ -8,9 +8,21 @@ NextStep helps students who re-enrolled after stopping out identify what is gett
 
 The app starts with support in the student’s current program. If the student wants alternatives, it can suggest a reviewed program example based on their interests, learning preferences, and access needs.
 
-## Project Author
-**Enrique C. Mendez Jr.**
-I am the sole contributor working on NextStep. My work includes defining the student support approach, reviewing the implementation, testing the app, refining its instructions, reviewing responses, and publishing the repository.
+## Team
+Capstone project by **Jasper Kimball**, **Enrique C. Mendez Jr.**, **Meredith McFadden**, and **Travis Hoa**.
+
+| Team member | Contributions |
+|---|---|
+| Enrique C. Mendez Jr. | Original NextStep concept and implementation, student support approach, repository publishing, and demo introduction |
+| Jasper Kimball | README and setup documentation, report (title page, problem, architecture, AI use), demo introduction and architecture segment, packaging and submission |
+| Meredith McFadden | Expanded program directory and support guide, report design-decisions section, live end-to-end demo, final proofread |
+| Travis Hoa | Tests and evaluation for the expanded data, fresh-setup verification, report results and limitations, guardrails and evaluation demo segment |
+
+## AI Use
+AI tools were used in this project, as the course requires us to disclose.
+- **Claude Code (Anthropic)** assisted with drafting and revising documentation, including parts of this README, the setup guide and the report.
+- The application itself calls an OpenAI model (`gpt-4.1-mini` by default) in Live AI mode to generate student plans. That is a product feature, not a development aid.
+- Sections of the report written or drafted with AI are labeled in the report. The team reviewed, edited and takes responsibility for all submitted material.
 
 ## Project Status
 The application is running and has been tested in both Practice and Live AI modes.
@@ -30,6 +42,8 @@ The live evaluation produced four plans and blocked one injection attempt before
 6. Review the sources supporting the plan.
 
 ## Course Techniques
+| Technique | How NextStep uses it |
+|---|---|
 | Retrieval-augmented generation (RAG) | Retrieves relevant guidance and program information before generating a response. |
 | Structured output | Organizes the response into defined fields and checks program and source references. |
 | Input and output guardrails | Checks input, removes detected identifiers, screens for injection markers, and withholds invalid responses. |
@@ -103,7 +117,7 @@ python scripts/evaluate.py
 The evaluation script checks five fictional cases:
 
 | Case | Expected behavior |
-
+|---|---|
 | Work and family responsibilities | Provide current-program support and a suitable program example. |
 | Preference for regular deadlines | Suggest a reviewed option consistent with that preference. |
 | Career outside the directory | Avoid inventing a program and explain the directory’s limits. |
@@ -122,7 +136,7 @@ Passing workflow checks does not replace reviewing each response for accuracy, r
 
 ## Repository Contents
 | File or folder | Purpose |
-
+|---|---|
 | `app.py` | Streamlit application |
 | `nextstep/models.py` | Input and response structures |
 | `nextstep/retrieval.py` | Program filtering and evidence retrieval |
