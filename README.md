@@ -13,14 +13,14 @@ Capstone project by **Jasper Kimball**, **Enrique C. Mendez Jr.**, **Meredith Mc
 
 | Team member | Contributions |
 |---|---|
-| Enrique C. Mendez Jr. | Original NextStep concept and implementation, student support approach, repository publishing, and demo introduction |
-| Jasper Kimball | README and setup documentation, report (title page, problem, architecture, AI use), demo introduction and architecture segment, packaging and submission |
-| Meredith McFadden | Expanded program directory and support guide, report design-decisions section, live end-to-end demo, final proofread |
-| Travis Hoa | Tests and evaluation for the expanded data, fresh-setup verification, report results and limitations, guardrails and evaluation demo segment |
+| Enrique C. Mendez Jr. | Original NextStep concept and implementation (retrieval, structured output, guardrails and Streamlit app), repository setup, and the demo's introduction, code walkthrough and Live AI segments |
+| Jasper Kimball | Team coordination, README and setup documentation, follow-up fixes for the expanded directory (tie-break and six-program wording), report (title page, problem, architecture, AI use), video editing, packaging and submission |
+| Meredith McFadden | Expanded program directory from three to six programs (each checked against its official page) and support guide to seven entries, report design-decisions section, Practice-mode demo segment, final proofread |
+| Travis Hoa | Tests for program ranking, access constraints and retrieval of the new guides; six expanded Practice evaluation scenarios added to CI; results and limitations report; guardrails and evaluation demo segment |
 
 ## AI Use
 AI tools were used in this project, as the course requires us to disclose.
-- **Claude Code (Anthropic)** assisted with drafting and revising documentation, including parts of this README, the setup guide and the report.
+- **Claude Code (Anthropic)** assisted with drafting and revising documentation (parts of this README, the setup guide and the report), with the follow-up code changes for the expanded directory (tie-break and six-program wording), and with trimming and joining the demo video clips.
 - The application itself calls an OpenAI model (`gpt-4.1-mini` by default) in Live AI mode to generate student plans. That is a product feature, not a development aid.
 - Sections of the report written or drafted with AI are labeled in the report. The team reviewed, edited and takes responsibility for all submitted material.
 
