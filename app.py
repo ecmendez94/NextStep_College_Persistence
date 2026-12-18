@@ -47,7 +47,7 @@ with check_tab:
             internet = st.checkbox("I have reliable internet and a computer", value=True)
             access = st.checkbox("I could attend classes in San Marcos, Texas", value=False)
             alternatives = st.checkbox("Show me an alternative program if one fits", value=True)
-        st.caption("This small directory contains three business examples. It cannot assess admission, aid, or accepted credits.")
+        st.caption("This small directory contains six business examples. It cannot assess admission, aid, or accepted credits.")
         submitted = st.form_submit_button("Find my next step", type="primary")
     if submitted:
         # A previous plan must not remain visible after a new invalid or failed request.
@@ -108,7 +108,7 @@ with check_tab:
 
 with library_tab:
     st.subheader("A small directory, not every possible path")
-    st.write("These business examples illustrate different formats. Program details were reviewed on December 13, 2026; confirm current details with the institution.")
+    st.write("These business examples illustrate different formats. Program details were reviewed on December 13 and 17, 2026; confirm current details with the institution.")
     try:
         programs, _ = load_data()
     except (OSError, ValueError, KeyError):
@@ -150,7 +150,7 @@ with about_tab:
         "accepted credits, total costs, and financial aid with that school."
     )
     st.caption(
-        "NextStep includes three business-program examples. "
+        "NextStep includes six business-program examples. "
         "Suggestions help you start a conversation; they do not "
         "confirm eligibility or replace academic advising."
     )
