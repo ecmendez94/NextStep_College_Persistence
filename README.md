@@ -3,6 +3,8 @@
 ## Try NextStep
 [Open the application](https://nextstep-college-persistence.streamlit.app/)
 
+[Watch the demo video (9:16, MP4)](https://github.com/ecmendez94/NextStep_College_Persistence/releases/tag/final-submission)
+
 ### Staying enrolled after returning to college
 NextStep helps students who re-enrolled after stopping out identify what is getting in their way and choose one manageable next step.
 
